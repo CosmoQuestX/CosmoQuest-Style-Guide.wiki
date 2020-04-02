@@ -13,7 +13,7 @@ Information is provided for both print and online applications, including WordPr
 # Branding
 This section includes information required to present consistent branding for all CosmoQuest collateral, including logos, colors, fonts, etc.
 
-To learn more about a topics, click on the appropriate link.
+To learn more about a topic, click on the appropriate link.
 
 ## Logo Requirements
 * CosmoQuest Logo
